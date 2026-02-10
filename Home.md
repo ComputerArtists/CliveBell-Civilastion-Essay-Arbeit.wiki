@@ -30,7 +30,7 @@ Die Skripte versuchen, diese Thesen **symbolisch, langsam und ästhetisch** (Kan
 | Kapitel / Abschnitt                         | Thema / These                                      | Haupt-Skript(e) / Ordner                               | Status      |
 |---------------------------------------------|----------------------------------------------------|--------------------------------------------------------|-------------|
 | Dedication & Introduction                   | Widmung an Virginia Woolf, Nachkriegs-Enttäuschung | (nicht visualisiert – nur Textgrundlage)               | –           |
-| II. What Civilization Is Not                | Barbarismus-Trias (Grausamkeit, Aberglaube, Instinkt) | Trias Barbarica, Pulsierender Barbarismus, Evolutionärer Kontrast | abgeschlossen |
+| II. [What Civilization Is Not](WhatCivilizationIsNot)              | Barbarismus-Trias (Grausamkeit, Aberglaube, Instinkt) | Trias Barbarica, Pulsierender Barbarismus, Evolutionärer Kontrast | abgeschlossen |
 | III. The Paragons                           | Athen – Renaissance – Frankreich als Höhepunkte    | Paragons – Strahlendes Zentrum, Zeitstrahl der Höhepunkte | abgeschlossen |
 | IV. Sense of Values                         | Ästhetik, Ethik, Intellekt um ihrer selbst willen  | Wert-Harmonie, Wert-Pyramide, Wert-Kontrast            | abgeschlossen |
 | V. Reason Enthroned                         | Vernunft als oberster Wert auf dem Thron           | Reason Enthroned – Der Thron der Vernunft              | abgeschlossen |
