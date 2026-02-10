@@ -65,6 +65,48 @@ Die positiven Pole folgen:
 
 Der pulsierende Barbarismus ist das **ständige Hintergrundrauschen**, das den evolutionären Aufstieg immer bedroht – und das nur durch bewusste Anstrengung einer kleinen Elite in Schach gehalten werden kann.
 
+Weiterführende Links:
+
+Instinkt:
+
+[Der Instinkt. | Philosophisches Jahrbuch](https://philosophisches-jahrbuch.de/wp-content/uploads/2018/10/PJ20_S33-53_Klimke_Der-Instinkt.pdf)
+
+[A.12 Instinkt und Intellekt](https://sites.ualberta.ca/~brigandt/Instinkt_und_Intellekt.pdf)
+
+[Natur & Technik Instinkt](https://www.br.de/radio/bayern2/sendungen/radiowissen/mensch-natur-umwelt/instinkt-arbeitsblatt-download102~attachment.pdf?)
+
+Schönheit:
+
+[Fluter Herbst 2025 / Nr. 96, Schönheit](https://www.bpb.de/system/files/dokument_pdf/fluter_no.96_Schoenheit_BF_ua.pdf)
+
+[Die Schönheit der Welt als Lebensfrage](https://www.soziologie.phil.fau.de/files/2018/08/Bosch-Die-Sch%25C3%25B6nheit-der-Welt-als-Lebensfrage_%25C3%2584sthetischer-Widerstand.pdf)
+
+[Schönheit und Ästhetizität - Zur Verwissenschaftlichung ...](https://www.leuphana.de/fileadmin/user_upload/services/miz/texte_grossmann/grossmann_schoenheit.pdf)
+
+Geschmack:
+
+[19.02.– 17.05.2020 Der Geschmack DER KUNST Amuse- Bouche](https://www.tinguely.ch/dam/jcr:287f326f-cecc-4b6d-96bf-acf82965e623/MT_Amusebouche_Museumsheft_low.pdf)
+
+[Geschmack als Differenz, die den Unterschied macht? - Blog.zhdk.ch](https://blog.zhdk.ch/iaejournal/files/2015/06/AER10_puffert.pdf)
+
+[Ferdinand Nigg: Der Geschmack von Kunst - eLiechtensteinensia](https://www.eliechtensteinensia.li/viewer/api/v1/records/000476564_2016/files/images/2016-01-16_028_vbhp_4c_2016-01-16.tif/full.pdf?divID=LOG_0003)
+
+Chaos:
+
+[Zufall und Chaos](https://www.math.uni-sb.de/ag/speicher/vortraege/speicher/Zufall+Chaos.pdf)
+
+[Ordnung und Chaos: Theorie dynamischer Systeme - Uni Bremen](https://www.itp.uni-bremen.de/prichter/download/Vorlesungen/Ordnung_und_Chaos_WiSe0708.pdf)
+
+[Chaos und Šarkovskiˇıs Anordnung der natürlichen Zahlen∗](https://www.wias-berlin.de/people/mielke/diverses/sh_fin03.pdf)
+
+Grausamkeit:
+
+[Grausamkeit als Gegenteil von Barmherzigkeit - Frogwords](https://www.frogwords.de/_media/predigten/grausamkeit_therock_predigt.pdf)
+
+[Grausamkeit und Metaphysik - Refubium](https://refubium.fu-berlin.de/bitstream/fub188/14862/1/Schaub_Grausamkeit_und_Metaphysik_neu.pdf)
+
+[Grausamkeit. Blockseminar - Dr. Heidi Salaverría](https://www.salaverria.de/images/pdf/WS08.pdf)
+
 ---
 
 *Teil der visuellen Bell-Projekt-Sammlung*  
