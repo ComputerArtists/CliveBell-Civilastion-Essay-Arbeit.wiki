@@ -109,6 +109,7 @@ Fabriken und Politik:
 [Hermann Lübbe Technokratie. Politische und wirtschaftliche ...](https://d-nb.info/1217485155/34)
 
 [FABRIKREDE des Abgeordneten Franz Joseph Buss über das ...](https://www.ebfr.de/media/download/variant/901965/fabrikrede_von_buss.pdf)
+
 +
 ---
 
