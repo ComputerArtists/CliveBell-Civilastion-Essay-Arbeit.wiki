@@ -68,7 +68,7 @@ Alle drei Skripte zeigen die Trias visuell:
 Kapitel II ist der **negative Ausgangspunkt**.  
 Die positiven Merkmale der Zivilisation (Sense of Values, Reason Enthroned, Disseminators, How to Make) folgen in den Kapiteln III–VII.
 
-## Weierführende Linnks:
+## Weierführende Links:
 
 Zivilsation:
 
