@@ -116,6 +116,7 @@ Faschismus:
 [Zur Kritik der faschistischen Ideologie](https://gyorgylukacs.files.wordpress.com/2021/10/zur-kritik-der-faschistischen-ideologie-by-georg-lukacc81cs-gyocc88rgy-lukacc81cs-z-lib.org_.pdf)
 
 [Faschismus - Kommunistischer Aufbau](https://komaufbau.org/wp-content/uploads/2023/04/Faschismus-Buch-Web.pdf)
+
 ---
 
 *Teil der visuellen Bell-Projekt-Sammlung*  
