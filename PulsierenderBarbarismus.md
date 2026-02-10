@@ -75,6 +75,47 @@ Die positiven Pole folgen:
 
 Der pulsierende Barbarismus ist das **ständige Hintergrundrauschen**, das die Zivilisation immer bedroht – und das nur durch bewusste Anstrengung einer kleinen Elite in Schach gehalten werden kann.
 
+Weiterführende Links:
+
+Kriegspropganda:
+
+[Kriegspropaganda versus Friedens-Journalismus](https://d-nb.info/1104173212/34)
+
+[Friedensbildung Aktuell / Kriegs- und Hasspropaganda](https://www.friedensbildung-bw.de/fileadmin/friedensbildung-bw/redaktion/bilder/Friedensbildung_AKTUELL/20180430_FriBi_AKTUELL_Kriegs-und-Hasspropaganda_01.pdf)
+
+[SND Workshop Kriegspropaganda 20241012 - Sicherheit neu denken](https://www.sicherheitneudenken.de/media/download/variant/401362/snd-workshop-kriegspropaganda-20241012.pdf)
+
+Spritismus:
+
+[Zander Spiritismus (Aries)](https://www.unifr.ch/screl/de/assets/public/Zander%20Spiritismus%20(Aries).pdf)
+
+[Der Spiritismus - Internet Archive](https://archive.org/download/derspiritismus00hart/derspiritismus00hart.pdf)
+
+[spiritismus unD channeling - Abenteuer Weltanschauungen](https://www.abenteuer-weltanschauungen.de/system/files/dateien/Apologetisches%20ABC%20-%20Spiritismus%20und%20Channeling.pdf)
+
+Rassenwahn:
+
+[Statt Demokratie: Rassenwahn, Terror und Krieg - Erinnern.at](https://www.erinnern.at/media/b873d774e6fee64a6ab8c2f47891ff11/M2.pdf/@@download/file/M2.pdf)
+
+[Rassistische Realitäten: Wie setzt sich Deutschland mit Rassismus ...](https://www.rassismusmonitor.de/fileadmin/user_upload/NaDiRa/CATI_Studie_Rassistische_Realit%C3%A4ten/DeZIM-Rassismusmonitor-Studie_Rassistische-Realit%C3%A4ten_Wie-setzt-sich-Deutschland-mit-Rassismus-auseinander.pdf)
+
+[Tödliche Medizin - Jüdisches Museum Berlin](https://www.jmberlin.de/toedliche-medizin/pdf/museumsjournal_dt.pdf)
+
+Bolschewismus:
+
+[Der Bolschewismus - Internet Archive](https://ia801005.us.archive.org/19/items/derbolschewismus00duhr/derbolschewismus00duhr.pdf)
+
+[Der Bolschewismus und die deutsche Zukunft - Refubium](https://refubium.fu-berlin.de/bitstream/handle/fub188/20467/eltzbols_BV011634856.pdf?sequence=1&isAllowed=y)
+
+[Thesen über den Bolschewismus - La Bataille socialiste](https://bataillesocialiste.wordpress.com/wp-content/uploads/2007/07/gikh.pdf)
+
+Faschismus:
+
+[FASCHISMUS IN GESCHICHTE UND GEGENWART](https://www.rosalux.de/fileadmin/rls_uploads/pdfs/Manuskripte/Manuskripte_26_Faschismusstudie.pdf)
+
+[Zur Kritik der faschistischen Ideologie](https://gyorgylukacs.files.wordpress.com/2021/10/zur-kritik-der-faschistischen-ideologie-by-georg-lukacc81cs-gyocc88rgy-lukacc81cs-z-lib.org_.pdf)
+
+[FASCHISMUS - Kommunistischer Aufbau](https://komaufbau.org/wp-content/uploads/2023/04/Faschismus-Buch-Web.pdf)
 ---
 
 *Teil der visuellen Bell-Projekt-Sammlung*  
