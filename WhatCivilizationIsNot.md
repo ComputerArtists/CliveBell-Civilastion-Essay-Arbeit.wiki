@@ -47,7 +47,7 @@ In diesem Projekt haben wir das Kapitel in mehreren Processing-Skripten umgesetz
 
 - **[Trias Barbarica](TriasBarbarica)** – pulsierende rote/graue Dreiecke und Liniengewirr  
 - **[Pulsierender Barbarismus](PulsierenderBarbarismus)** – chaotische Partikel-Explosionen  
-- **Evolutionärer Kontrast** – Übergang von Dunkel/Chaos zu Hell/Vernunft (Fade-Effekt)
+- **[Evolutionärer Kontrast](EvolutionärerKontrast)** – Übergang von Dunkel/Chaos zu Hell/Vernunft (Fade-Effekt)
 
 Alle drei Skripte zeigen die Trias visuell: Grausamkeit (rot/zackig), Aberglaube (dunkel/irrational), fehlende Vernunft (chaotisch/ungeordnet).
 
