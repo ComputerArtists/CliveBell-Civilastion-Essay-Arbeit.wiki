@@ -45,7 +45,7 @@ Zivilisation ist also **kein** Zustand materiellen Wohlstands oder politischer G
 
 In diesem Projekt haben wir das Kapitel in mehreren Processing-Skripten umgesetzt:
 
-- **Trias Barbarica** – pulsierende rote/graue Dreiecke und Liniengewirr  
+- **[Trias Barbarica](TriasBarbarica)** – pulsierende rote/graue Dreiecke und Liniengewirr  
 - **Pulsierender Barbarismus** – chaotische Partikel-Explosionen  
 - **Evolutionärer Kontrast** – Übergang von Dunkel/Chaos zu Hell/Vernunft (Fade-Effekt)
 
