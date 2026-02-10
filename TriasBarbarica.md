@@ -68,6 +68,48 @@ Alle drei Skripte zeigen die Trias visuell:
 Kapitel II ist der **negative Ausgangspunkt**.  
 Die positiven Merkmale der Zivilisation (Sense of Values, Reason Enthroned, Disseminators, How to Make) folgen in den Kapiteln III–VII.
 
+## Weierführende Linnks:
+
+Zivilsation:
+
+[Die Mühlen der Zivilisation 1](https://www.ssoar.info/ssoar/bitstream/handle/document/82657/sopolis-die-muehlen-der-zivilisation-1.pdf?sequence=-1&isAllowed=y)
+
+[Bajohr Johe Lohalm Zivilisation und Barbarei.pdf](https://zeitgeschichte-hamburg.de/files/public/FZH/Publikationen_digital/Bajohr%20Johe%20Lohalm%20Zivilisation%20und%20Barbarei.pdf)
+
+[Kriege, Rebellionen und Kriege zwischen Zivilisationen](https://www.bmlv.gv.at/pdf_pool/publikationen/03_jb99_03.pdf)
+
+Grausamkeit:
+
+[Einleitung aus Grausamkeit und Metaphysik (2009)](https://www.burg-halle.de/home/294_schaub/Publikationen/7._GuMP/EinleitungGuMP__2009_.pdf)
+
+[Dietrich Schotte - Grausamkeit - Universität Regensburg](https://www.uni-regensburg.de/assets/philosophie-kunst-geschichte-gesellschaft/geschichte-der-philosophie/dokumente/Schotte/Schotte_Grausamkeit-Anthologie_Darmstadt-WBG__2023.pdf)
+
+[Wider die Grausamkeit - Rosa-Luxemburg-Stiftung](https://www.rosalux.de/fileadmin/rls_uploads/pdfs/sonst_publikationen/Segato-Wider_die_Grausamkeit.pdf)
+
+Menschlichkeit:
+
+[Professionalität und Menschlichkeit in der Kommunikation](https://www.schulz-von-thun.de/aktuell/professionalitaet-und-menschlichkeit-in-der-kommunikation?file=files/Inhalte/PDF-Dateien/Professionalita%CC%88t%20und%20Menschlichkeit.pdf&cid=6441)
+
+[Menschlichkeit. Vom Plan der Humanisierung der Welt](https://www.matthes-seitz-berlin.de/fs/products/menschlichkeit.-vom-plan-der-humanisierung-der-welt/msb_goldstein_menschlichkeit_leseprobe.pdf)
+
+[Das Thema Menschlichkeit im Unterricht](https://human-project.net/wp-content/uploads/Skript_buch-menschlichkeit-jetzt-final.pdf)
+
+Vernunft:
+
+[das leben der vernunft](https://www.uni-trier.de/fileadmin/fb1/PHI/Dr._Dieter_Huening/Das_Leben_der_Vernunft_Flyer_Hrsg_gesamt.pdf)
+
+[Immanuel Kant Kritik der reinen Vernunft](https://www.ciando.com/img/books/extract/3787321128_lp.pdf)
+
+[I. Der vernunftbegabte Mensch](https://www.umwelt.uni-hannover.de/fileadmin/umwelt/Publikationen/Schriftenreihen/Arbeitsmaterialien/1_Der_vernunftbegabte_Mensch.pdf)
+
+Fabriken und Politik:
+
+[Informationen zur politischen Bildung 315 – Das 19. Jahrhundert](https://www.bpb.de/system/files/dokument_pdf/19.%20Jahrhundert_Barrierefrei_5_optimiert.pdf)
+
+[Hermann Lübbe Technokratie. Politische und wirtschaftliche ...](https://d-nb.info/1217485155/34)
+
+[FABRIKREDE des Abgeordneten Franz Joseph Buss über das ...](https://www.ebfr.de/media/download/variant/901965/fabrikrede_von_buss.pdf)
++
 ---
 
 *Teil der visuellen Bell-Projekt-Sammlung*  
