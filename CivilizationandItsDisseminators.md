@@ -80,6 +80,28 @@ Und führt zu:
 
 Die Disseminators sind die **Verbreiter** – ohne sie bleibt Zivilisation ein isoliertes Phänomen in der Geschichte.
 
+## Weiterführende Links:
+
+Verbreitung der Zivilisation:
+
+[Weltbilder - Bundeszentrale für politische Bildung](https://www.bpb.de/system/files/dokument_pdf/APuZ_2015-41-42_online_0.pdf)
+
+[Theodor W. Adorno / Max Horkheimer - Dialektik der Aufklärung](https://giuseppecapograssi.files.wordpress.com/2013/08/dialektik_aufklaerung.pdf)
+
+[Zivilisationskollaps - Wikipedia](https://de.wikipedia.org/wiki/Zivilisationskollaps)
+
+Träger der Zivilisation:
+
+[Der Ursprung der Familie, des Privateigentums und des Staats](https://marx-wirklich-studieren.net/wp-content/uploads/2012/11/engels-ursprung-der-familie-usw.pdf)
+
+
+
+Künstler:
+
+Intellektuelle:
+
+Aristokraten:
+
 ---
 
 *Teil der visuellen Bell-Projekt-Sammlung*  
