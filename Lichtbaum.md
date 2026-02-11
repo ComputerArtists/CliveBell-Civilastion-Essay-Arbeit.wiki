@@ -71,6 +71,40 @@ Kapitel VII sagt:
 
 Es ist Bells **Programm** – bewusst anti-egalitär und elitär.
 
+## Weiterführende Links:
+
+Erziehung:
+
+[Elterliche Erziehung und Problemverhalten bei Jugendlichen](https://www.ssoar.info/ssoar/bitstream/handle/document/28286/ssoar-zff-2003-1-noack_et_al-elterliche_erziehung_und_problemverhalten_bei.pdf?sequence=1)
+
+[Emil, oder Über die erziehung; : Rousseau, Jean-Jacques, 1712-1778](https://archive.org/details/bub_gb_OXcpAAAAYAAJ)
+
+[Bildung und Erziehung als gemeinsame Aufgabe von Eltern ... - KMK](https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2018/2018_10_11-Empfehlung-Bildung-und-Erziehung.pdf)
+
+Erziehung zur Zivilisation:
+
+[Pädagogik der Aufklärung](https://www.bildung.uni-siegen.de/mitarbeiter/groddeck/files/07_08/4_paedagogik_der_aufklaerung_und_rousseau.pdf)
+
+[Jean-Jacques Rousseau und die Pädagogik der Aufklärung ...](https://www.ife.uzh.ch/dam/jcr:ffffffff-ddf6-e1f2-ffff-ffffb34ae60d/gesamtfs09.pdf)
+
+[Hermann Giesecke - Hitlers Pädagogen](http://www.hermann-giesecke.de/hitler.pdf)
+
+Erziehung zum Humanismuss:
+
+[lanthropismus und Neuhumanismus oder Das Problem der ... - BWP](https://www.bwpat.de/content/uploads/media/backes-haase_bwpat16.pdf)
+
+[Menschenbild-Implikationen im Kontext der Erziehungswissenschaft ](http://archiv.ub.uni-heidelberg.de/volltextserver/3217/1/diss-jk072.pdf)
+
+[Der Existentialismus ist ein Humanismus – Ein Kommentar - Sartre](https://sartreonline.com/ExistentialismusHumanismus.pdf)
+
+Erziehung zur Demokratie:
+
+[Demokratie-Lernen – Eine Aufgabe moderner Schulen - DeGeDe](https://degede.de/wp-content/uploads/2019/06/himmelmann-g2016-demokratielernen-10-jahre-degede.pdf)
+
+[Grundrechtsklarheit, Wertevermittlung, Demokratieerziehung](https://kultus.hessen.de/sites/kultus.hessen.de/files/2025-07/grundrechtsklarheit_wertevermittlung_demokratieerziehung.pdf)
+
+[Demokratie lernen - eine Aufgabe der Schule?!](https://library.fes.de/pdf-files/studienfoerderung/12035.pdf)
+
 ---
 
 *Teil der visuellen Bell-Projekt-Sammlung*  
