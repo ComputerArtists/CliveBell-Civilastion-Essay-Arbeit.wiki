@@ -73,6 +73,56 @@ Die Paragons sind die **historischen Belege**, dass Zivilisation möglich ist �
 
 Die Paragons sind die **strahlenden Zentren**, von denen aus Zivilisation ausstrahlt – und an denen sich alle späteren Epochen messen lassen müssen.
 
+## Weiterführende Links
+
+Kunst Athen:
+
+[die Epochen der bildenden Kunst](https://tll-open.badw.de/en/001690698/001690698.pdf)
+
+[Die Akropolis von Athen](https://www.lem.lu/pdf/trape/2024/Oberweis,%20Jamie%20(5C5)_Die%20Akropolis%20von%20Athen.pdf)
+
+[Artists in Athens - City of Crisis - Rosa-Luxemburg-Stiftung](https://www.rosalux.de/fileadmin/rls_uploads/pdfs/sonst_publikationen/artists_in_athens.pdf)
+
+Philosophie Athen:
+
+[Die Schulen von Athen des Raffael in den Stanzen des Vatikan: Wer ...](https://wwwalt.phil.hhu.de/philo/geldsetzer/Raffaels_Schule_von_Athen.pdf)
+
+[Das klassische Athen - FIS Universität Bamberg](https://fis.uni-bamberg.de/bitstream/uniba/56026/1/fisba56026.pdf)
+
+[Die Entstehung der Ethik im antiken Griechenland](https://bildung.rlp.de/fileadmin/user_upload/rfb.bildung.rlp.de/Evangelische_Religion/Sasse/Themen/Ethik/Ethik03__Griechenland_.pdf)
+
+Kunst Italien:
+
+[Lektionen](http://archiv.ub.uni-heidelberg.de/volltextserver/8683/1/Lektionen.pdf)
+
+[fama, artes, memoria. Künstlerische Selbstinszenierung im Italien ...](https://edoc.ub.uni-muenchen.de/24461/1/Juerjens_Theda.pdf)
+
+[zeit: Kunst und Theorie in Italien im 16. und 17. Jahrhundert](https://www.khist.uzh.ch/dam/jcr:fc9f3bbb-7a62-4eeb-b077-de8ea0fbe7ac/BA__FS17_Kunst%20und%20Theorie%20in%20Italien%20im%2016.%20u.%2017.%20Jh.pdf)
+
+Philosophie Italien:
+
+[Geschichte der Philosophie II Mittelalter und frühe Neuzeit VI](https://homepage.univie.ac.at/kurt.walter.zeidler/MA%2006.pdf)
+
+[Philosophie als Lebenskunst - unipub](https://unipub.uni-graz.at/obvugrhs/download/pdf/213590)
+
+[Philosophie der Lust - Zenodo](https://zenodo.org/record/165740/files/a-1b%20bd%206%20philo%20der%20lust.pdf?download=1)
+
+Kunst Frankreich:
+
+[Geschichte des Louvre](https://www.unibw.de/sowi/studienreisen-gup/berichte/geschichte-des-louvre.pdf)
+
+[Frankreich und das Bauhaus: Eine unmögliche Begegnung](https://www.db-thueringen.de/servlets/MCRFileNodeServlet/dbt_derivate_00042410/Claude_Schnaidt_pdfa.pdf)
+
+[LACAN, DIE AUSSTELLUNG - Centre Pompidou Metz](https://api.centrepompidou-metz.fr/files/d4d66ee1/dp_lacan_de_web.pdf)
+
+Philosophie Frankreich:
+
+[Die französische Philosophie im 19. Jahrhundert – Felix Ravaisson](https://projekt-gutenberg.org/authors/felix-ravaisson/books/die-franzoesische-philosophie-im-19-jahrhundert/)
+
+[HEGEL Vorlesungen über die Philosophie der Geschichte](https://philotextes.info/spip/IMG/pdf/hegel_philosophie_der_geschichte.pdf)
+
+[Sofies Welt](http://n1other.hjfile.cn/st/2016/07/27/87e5332817750d8910bcd183aed91bb4.pdf)
+
 ---
 
 *Teil der visuellen Bell-Projekt-Sammlung*  
