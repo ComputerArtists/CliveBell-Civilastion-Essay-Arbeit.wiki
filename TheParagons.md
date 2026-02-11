@@ -51,7 +51,7 @@ Bell betont immer wieder: Diese Gesellschaften waren **klein**, **elitär**, **b
 
 In diesem Projekt wurde das Kapitel in mehreren Processing-Skripten umgesetzt:
 
-- **Paragons – Strahlendes Zentrum** – drei goldene Strahlen (Athen, Renaissance, Frankreich) aus einem gemeinsamen Lichtkern
+- **[Paragons – Strahlendes Zentrum](Paragons–StrahlendesZentrum)** – drei goldene Strahlen (Athen, Renaissance, Frankreich) aus einem gemeinsamen Lichtkern
 - **Paragons – Zeitstrahl der Höhepunkte** – horizontaler Zeitstrahl mit pulsierenden Punkten und Hover-Details
 - **Paragons – Leuchtende Dreifaltigkeit** – drei vertikale Panels mit je eigener Farb- und Symbolwelt
 
