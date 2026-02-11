@@ -35,7 +35,7 @@ Die Skripte versuchen, diese Thesen **symbolisch, langsam und ästhetisch** (Kan
 | IV. [Sense of Values](SenseofValues)                         | Ästhetik, Ethik, Intellekt um ihrer selbst willen  | Wert-Harmonie, Wert-Pyramide, Wert-Kontrast            | abgeschlossen |
 | V. [Reason Enthroned](ReasonEnthroned)                         | Vernunft als oberster Wert auf dem Thron           | Reason Enthroned – Der Thron der Vernunft              | abgeschlossen |
 | VI. [Civilization and Its Disseminators](CivilizationandItsDisseminators)      | Kleine kultivierte Minderheiten als Träger         | Disseminators – Funken im Dunkel, Leuchtende Kerne     | abgeschlossen |
-| VII. How to Make a Civilization             | Rezept: Muße, Luxus, Erziehung, Schutz vor Krieg   | Rezept-Buch, Garten der Elite, Lichtschule, Waage, Schutzglocke, Lichtbaum, Aufstieg des Überflusses | abgeschlossen |
+| VII. [How to Make a Civilization](HowtoMakeaCivilization)             | Rezept: Muße, Luxus, Erziehung, Schutz vor Krieg   | Rezept-Buch, Garten der Elite, Lichtschule, Waage, Schutzglocke, Lichtbaum, Aufstieg des Überflusses | abgeschlossen |
 
 ## Gemeinsame Steuerung aller Skripte
 
