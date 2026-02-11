@@ -41,7 +41,7 @@ Bell betont: Diese drei Werte sind **selten** und **zerbrechlich**. Sie können 
 In diesem Projekt wurde das Kapitel in mehreren Processing-Skripten umgesetzt:
 
 - **[Wert-Harmonie](Wert-Harmonie)** – Leuchtende Balance der drei Werte (Ästhetik, Ethik, Intellekt)  
-- **Wert-Pyramide** – Aufstieg der Werte von utilitaristisch (unten) zu intrinsisch (oben)  
+- **[Wert-Pyramide](Wert-Pyramide)** – Aufstieg der Werte von utilitaristisch (unten) zu intrinsisch (oben)  
 - **Wert-Kontrast** – Vorher/Nachher (Chaos ohne Werte vs. Harmonie mit Werten)
 
 Alle drei Skripte zeigen den **Sense of Values** als **leuchtende, pulsierende Präsenz** – selten, zerbrechlich, aber das eigentliche Herz der Zivilisation.
