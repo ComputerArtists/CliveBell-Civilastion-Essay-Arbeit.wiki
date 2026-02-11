@@ -48,7 +48,7 @@ Das Kapitel VII wurde in sieben Processing-Skripten umgesetzt – jedes zeigt ei
 - **[Waage der Zivilisation](WaagederZivilisation)** – Elite vs. Masse (bewusste Ungleichheit)
 - **[Schutzglocke der Vernunft](SchutzglockederVernunft)** – goldene Glocke schützt vor Krieg & Chaos
 - **[Lichtbaum](Lichtbaum)** – Baum mit dunklem Wurzelwerk und goldener Krone (Aufstieg durch Erziehung)
-- **Aufstieg des Überflusses** – goldene Formen steigen aus grauer Basis
+- **[Aufstieg des Überflusses](AufstiegdesÜberflusses)** – goldene Formen steigen aus grauer Basis
 
 Alle Skripte zeigen: Zivilisation ist ein **gezielter, elitärer Bauplan** – kein natürlicher Fortschritt.
 
