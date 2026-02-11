@@ -67,6 +67,48 @@ Kapitel VII sagt:
 
 Es ist Bells **Programm** – bewusst anti-egalitär und elitär.
 
+## Weiterführende Links:
+
+Zivilisations Entstehung:
+
+[Barbarei und Zivilisation Europa und die staatenlosen Gesellschaften](https://www.europa.clio-online.de/essay/id/fdae-1450)
+
+[Foucault Handbuch](https://www.hf.uni-koeln.de/data/sozbeh/File/Foucault_Handbuch_978-3-476-05717-4.pdf)
+
+[Möglichkeit - Über einen Grundbegriff der praktischen Philosophie ...](https://www.ssoar.info/ssoar/bitstream/handle/document/92479/ssoar-2021-gantner-Moglichkeit_Uber_einen_Grundbegriff_der.pdf?sequence=1&isAllowed=y&lnkname=ssoar-2021-gantner-Moglichkeit_Uber_einen_Grundbegriff_der.pdf)
+
+Erziehung:
+
+[Immanuel Kant über Erziehung - TOBIAS-lib - Universität Tübingen](https://publikationen.uni-tuebingen.de/xmlui/bitstream/handle/10900/87513/ImmanuelKantUeberErziehung.pdf)
+
+[Philosophie der Erziehung. -- : Krieck, Ernst - Internet Archive](https://archive.org/details/philosophiederer00krieuoft)
+
+[Moralität und Erziehung bei Immanuel Kant - Uni Kassel](https://www.uni-kassel.de/upress/online/frei/978-3-89958-344-1.volltext.frei.pdf)
+
+Massenbildung:
+
+[Erwachsenenbildung und soziales Engagement](https://www.die-bonn.de/doks/faulstich0102.pdf)
+
+[Freiheit und Einsamkeit in der „Massen- universität“. Bildungs ...](https://www.ife.uzh.ch/dam/jcr:7787f52b-51af-4796-87a1-21a6fdd34632/Freiheit%20und%20Einsamkeit%20in%20der%20Massenuniversitaet.pdf)
+
+[Bildungsgefälle schürt weltweit Konflikte - Deutschlandfunk Kultur](https://www.deutschlandfunkkultur.de/demografie-experte-reiner-klingholz-bildungsgefaelle-100.html)
+
+Vernunftsförderung:
+
+[Georg Lukács Die Zerstörung der Vernunft - Band 2 - Irrationalismus ](https://giuseppecapograssi.wordpress.com/wp-content/uploads/2013/08/georg_lukacs_die_zerstc3b6rung_der_vernunft_bd_2bookos-org.pdf)
+
+[Kritik der praktischen Vernunft](https://archive.org/download/kritikderpraktis00kantuoft/kritikderpraktis00kantuoft.pdf)
+
+[Die Vernunft der Kommunikation und das Problem einer diskursiven ...](http://archiv.ub.uni-heidelberg.de/volltextserver/1813/1/tesiWR.PDF)
+
+Elite:
+
+[Mechanismen der Elitebildung. Theoretisches Konzept ... - peDOCS](https://www.pedocs.de/volltexte/2022/24168/pdf/Sackmann_2019_Mechanismen_der_Elitebildung.pdf)
+
+[Kritik und Perspektiven der Demokratietheorie](https://www.ssoar.info/ssoar/bitstream/handle/document/89750/ssoar-2015-hetzel_et_al-Die_unendliche_Aufgabe_Kritik_und.pdf?sequence=1&isAllowed=y&lnkname=ssoar-2015-hetzel_et_al-Die_unendliche_Aufgabe_Kritik_und.pdf)
+
+[Die Angst der Machteliten vor dem Volk](https://www.uni-kiel.de/psychologie/mausfeld/pubs/Mausfeld_Die_Angst_der_Machteliten_vor_dem_Volk.pdf)
+
 ---
 
 *Teil der visuellen Bell-Projekt-Sammlung*  
