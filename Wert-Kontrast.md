@@ -59,6 +59,48 @@ Der Wert-Kontrast zeigt den **extremen Unterschied** zwischen Barbarismus und Zi
 
 Der Sense of Values ist das **Herzstück** – der Kontrast zeigt, wie radikal die Welt sich verändert, sobald er da ist.
 
+## Weiterführende Links:
+
+Nützlichkeit:
+
+[Text: Utilitarismus](https://tu-dresden.de/gsw/ew/ibbd/gp/ressourcen/dateien/forschung/sylber/ethik/herausfordernde-situation_ethik/Text_Utilitarismus.pdf)
+
+[Philosophen als politische Lehrer](https://augustana.de/fileadmin/user_upload/Philosophie/OesterreichPhilosophenalspolitischeLehrer.pdf)
+
+[1. Jeremy Bentham: Die Messbarkeit der Moral 1.1. Ein Praxisbeispiel](https://www.philosophia.lu/downloads/mill.pdf)
+
+Ästetik:
+
+[Schillers Theorie der Ästhetik basiert auf Kants Philosophie. Das ...](https://philmath.org/Theorie%20der%20Aesthetik.pdf)
+
+[Ästhetik der Autonomie - Philosophie der Performance-Kunst](https://library.oapen.org/bitstream/handle/20.500.12657/88519/9783839452141.pdf?sequence=1&isAllowed=y)
+
+[MARTIN SEEL Ästhetik – ein Herzstück der Philosophie](https://www.dgae.de/wp-content/uploads/2017/06/dgaeX_dud_seel.pdf)
+
+Ethik:
+
+[Einführung in die philosophische Ethik - noah.nrw](https://noah.nrw/download/pdf/4284555.pdf)
+
+[Einführung in die Ethik - OAPEN Library](https://library.oapen.org/bitstream/id/09d39577-a371-4207-b2ed-42ea0d415db5/2021_Book_Einf%C3%83%C2%BChrungInDieEthik.pdf)
+
+[Philosophie und Ethik - Arbeitsblätter und Unterrichtsmaterialien](https://www.bildungsserver.de/schule/philosophie-und-ethik-4917-de.html)
+
+Intellekt:
+
+[Künstliche Intelligenz und menschlicher Verstand](https://www.ssoar.info/ssoar/bitstream/handle/document/5275/ssoar-1991-3-4-manhart-kunstliche_intelligenz_und_menschlicher_verstand.pdf?sequence=1)
+
+[Neurowissenschaftliche Deutungen von Intelligenz in den Medien ...](https://www.uni-kassel.de/upress/online/frei/978-3-89958-640-4.volltext.frei.pdf)
+
+[Der Intellekt als Werkzeug des Willens](https://www.arthur-schopenhauer-studienkreis.de/Intellekt-Wille/intellekt-wille.html)
+
+Willen:
+
+[Manuskript: Teil 1: Des Menschen freier Wille - Deutschlandfunk](https://www.deutschlandfunk.de/philosophie-im-hirnscan-manuskript-teil-1-des-menschen-100.html)
+
+[Willensfreiheit und Deterministisches Chaos](https://d-nb.info/1014280001/34)
+
+[Willensfreiheit](https://www.psychologie.uni-heidelberg.de/ae/allg/lehre/030623_Freier_Wille.pdf)
+
 ---
 
 *Teil der visuellen Bell-Projekt-Sammlung*  
