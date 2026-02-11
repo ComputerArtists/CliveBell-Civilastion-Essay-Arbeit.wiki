@@ -7,7 +7,7 @@ Clive Bell – *Civilization* (Pelican Books, 1938), Kapitel III (S. 43 ff.)
 Nachdem Bell in Kapitel II ausführlich beschrieben hat, **was Zivilisation nicht ist** (Grausamkeit, Aberglaube, fehlende Vernunft), wendet er sich in Kapitel III dem **positiven Gegenbild** zu: den **Paragons** – den wenigen, unumstrittenen Höhepunkten der Menschheitsgeschichte, in denen Zivilisation wirklich erreicht wurde.
 
 Bell wählt bewusst **drei Beispiele**, die er als die klarsten und am besten dokumentierten Höhepunkte betrachtet:
-
+[Salon, Publikum und Künstler](https://archiv.ub.uni-heidelberg.de/artdok/9118/1/Baetschmann_Salon_Publikum_und_Kuenstler_2017.pdf)
 1. **Athen** – vor allem die Perikles-Zeit (ca. 480–404 v. Chr.)  
 2. **Renaissance-Italien** – ca. 1375–1527 (Florenz, Venedig, Rom)  
 3. **Frankreich** – von der Fronde bis zur Revolution (ca. 1653–1789)
@@ -53,7 +53,7 @@ In diesem Projekt wurde das Kapitel in mehreren Processing-Skripten umgesetzt:
 
 - **[Paragons – Strahlendes Zentrum](Paragons–StrahlendesZentrum)** – drei goldene Strahlen (Athen, Renaissance, Frankreich) aus einem gemeinsamen Lichtkern
 - **[Paragons – Zeitstrahl der Höhepunkte](Paragons–ZeitstrahlderHöhepunkte)** – horizontaler Zeitstrahl mit pulsierenden Punkten und Hover-Details
-- **Paragons – Leuchtende Dreifaltigkeit** – drei vertikale Panels mit je eigener Farb- und Symbolwelt
+- **[Paragons – Leuchtende Dreifaltigkeit](Paragons–LeuchtendeDreifaltigkeit)** – drei vertikale Panels mit je eigener Farb- und Symbolwelt
 
 Alle drei Skripte zeigen die Paragons als **leuchtende, isolierte Höhepunkte** – selten, zerbrechlich, elitär.
 
