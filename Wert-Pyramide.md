@@ -100,11 +100,17 @@ Notwendigkeit:
 
 [Faktizität, Notwendigkeit und Zufälligkeit bei Husserl](https://epub.ub.uni-muenchen.de/12544/1/Faktizitaet_Notwendigkeit_und_Zufaelligkeit_bei_Husserl.1.1doc.pdf)
 
-
+[Möglichkeit - Über einen Grundbegriff der praktischen Philosophie ...](https://library.oapen.org/bitstream/handle/20.500.12657/88529/9783839455623.pdf?sequence=1&isAllowed=y)
 
 [Zufall oder Notwendigkeit? Die Frage nach dem Grundgesetz des ...](https://homepage.univie.ac.at/franz.martin.wimmer/zufall83.pdf)
 
 Überleben:
+
+[Wie ist ein ewiges Leben vorstellbar? - Glaubenssachen](https://www.ndr.de/kultur/sendungen/glaubenssachen/manuskript-134.pdf)
+
+[DAS ERHABENE IN DER PHILOSOPHIE DER GEGENWART Vom ...](https://archiv.ub.uni-heidelberg.de/volltextserver/20161/1/Philosophie_Dis%20-%20Polzer%20erg%C3%A4nzt.pdf)
+
+[„Nach dem Überleben“](https://zwst.org/sites/default/files/2021-07/Fachtagung-2011-Nach-dem-Ueberleben.pdf)
 
 ---
 
