@@ -65,6 +65,50 @@ Und bereitet vor auf:
 
 Reason Enthroned ist der **eigentliche Kern** – alles andere dient diesem einen Ziel: Vernunft auf dem Thron.
 
+## Weiterführende Links:
+
+Geist:
+
+[Einführung in die Philosophie des Geistes - KOPS](https://kops.uni-konstanz.de/bitstreams/3ba15cbf-9707-4378-8f26-bfa7626e0359/download)
+
+[Hegel1807-Phaenomenologie.pdf - hegel.net](https://hegel.net/hegelwerke/Hegel1807-Phaenomenologie.pdf)
+
+[Vorlesungen über die Philosophie der Geschichte - Projekt Gutenberg](https://projekt-gutenberg.org/authors/georg-wilhelm-friedrich-hegel/books/vorlesungen-ueber-die-philosophie-der-geschichte/)
+
+Rhetorik:
+
+[Philosophie und Rhetorik in der antiken Bildungsgeschichte](https://stroh.userweb.mwn.de/schriften/philosophie_rhetorik.pdf)
+
+[Rhetorik | Enzyklopädie Recht und Literatur - Uni Münster](https://repositorium.uni-muenster.de/document/miami/f69559a8-90b7-497d-baf3-2950bc51fc17/10.17879_79948688804.pdf)
+
+[Ordnung der Literatur II (Rhetorik) - Ruhr-Universität Bochum](https://staff.germanistik.rub.de/zelle/wp-content/uploads/sites/7/2010/04/GK_Aristoteles-Rhetorik_28-10-2011_erg05-06-16.pdf)
+
+Zivilisation:
+
+[Rüdiger Schnell (Hrsg.): Zivilsationsprozesse. Zu ... - peDOCS](https://www.pedocs.de/volltexte/2020/1288/pdf/EWR_2006_4_Musolff_Rezension_Schnell_Zivilsationsprozesse.pdf)
+
+[John R. Searles Philosophie des Sozialen](https://elekpub.bib.uni-wuppertal.de/ubwhsmig/download/pdf/3556451)
+
+[Philosophie der Menschenrechte in Theorie und Praxis - publish.UP](https://publishup.uni-potsdam.de/opus4-ubp/frontdoor/deliver/index/docId/40273/file/sgm18.pdf)
+
+Werkzeuge:
+
+[Denkwerkzeuge - Universität Greifswald](https://philosophie.uni-greifswald.de/storages/uni-greifswald/fakultaet/phil/philosophie/Mitarbeitende/Theoretische_Philosophie/Siegwart/Denkwerkzeuge/Denkwerkzeuge2015-Gesamt.pdf)
+
+[Heideggers Ge-Stell - Philosophie](https://www.philosophie.uni-wuppertal.de/fileadmin/philosophie/PDFs_allg/Seminarmaterialien/Trawny/Heideggers_Ge-Stell.pdf)
+
+[8-Was-heisst-Denken-1951-52.pdf - HEIDEGGER.RU](https://heidegger.ru/wp-content/uploads/2025/06/8-Was-heisst-Denken-1951-52.pdf)
+
+Werte:
+
+[1. Werte – ein Ausdruck der moralischen Alltagssprache](https://publikationen.uni-tuebingen.de/xmlui/bitstream/handle/10900/166761/Mandry%20-%202025%20-%20Werte.pdf?sequence=1&isAllowed=y)
+
+[WERTE – wie und wofür wir leben! - Schule.at](https://themen.schule.at/fileadmin/Werte_-_wie_und_wofuer_wir_leben/WEB_Sedlak_Werte.pdf)
+
+[Werte leben, Werte bilden - Österreichischer Integrationsfonds](https://www.integrationsfonds.at/fileadmin/user_upload/Werteleben_Wertebilden_OEIF.pdf)
+
+[Psychologie der Werte - Open Access LMU](https://epub.ub.uni-muenchen.de/56788/)
+
 ---
 
 *Teil der visuellen Bell-Projekt-Sammlung*  
