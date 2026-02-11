@@ -46,7 +46,7 @@ Das Kapitel VII wurde in sieben Processing-Skripten umgesetzt – jedes zeigt ei
 - **[Garten der Elite](GartenderElite)** – goldener Garten (Muße & Luxus) wächst aus dunklem Boden
 - **[Lichtschule](Lichtschule)** – Lichtkegel von oben (Vernunft & Erziehung)
 - **[Waage der Zivilisation](WaagederZivilisation)** – Elite vs. Masse (bewusste Ungleichheit)
-- **Schutzglocke der Vernunft** – goldene Glocke schützt vor Krieg & Chaos
+- **[Schutzglocke der Vernunft](SchutzglockederVernunft)** – goldene Glocke schützt vor Krieg & Chaos
 - **Lichtbaum** – Baum mit dunklem Wurzelwerk und goldener Krone (Aufstieg durch Erziehung)
 - **Aufstieg des Überflusses** – goldene Formen steigen aus grauer Basis
 
