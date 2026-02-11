@@ -71,6 +71,49 @@ Kapitel VII sagt:
 
 Es ist Bells **Programm** – bewusst anti-egalitär und elitär.
 
+## Weiterführende Links:
+
+Luxus:
+
+[ausstellung im zeitgeschichtlichen forum leipzig - hdg.de](https://www.hdg.de/fileadmin/bilder/12-Museumsmagazin/Museumsmagazin_Purer-Luxus.pdf)
+
+[Die Luxuskonzeption im „Journal des Luxus und der Moden“ im ...](https://ulb-dok.uibk.ac.at/download/pdf/1659733.pdf)
+
+[Digitale Sammlungen / Journal des Luxus und der Moden](https://digital.ulb.hhu.de/ihd/periodical/titleinfo/1911099)
+
+Verschwendung:
+
+[Wertschöpfungsmanagement: Grundlagen und Verschwendung](https://www.econstor.eu/bitstream/10419/202576/1/thi-abwp-24.pdf)
+
+[Die große Verschwendung - kritisches netzwerk](https://kritisches-netzwerk.de/sites/default/files/vance_packard_-_die_grosse_verschwendung_-_the_waste_makers_1960.pdf)
+
+[Essen retten in a Nutshell - TH OWL](https://www.th-owl.de/elsa/download/10575/10577/Masterarbeit_CarolinBeckmann_Theorie.pdf)
+
+Schönheit:
+
+[Platon - Das Gastmahl - Neue Akropolis](https://www.neueakropolis.at/philo-ecke/philosophie-wissen/werke-platons/platon-dasgastmahl.pdf)
+
+[Ästhetisches Erleben, Attraktivität, Schönheit und Liebe - Uni Münster](https://www.uni-muenster.de/Ebooks/index.php/series/catalog/book/15)
+
+[Philosophie Schönheit - Lehrer.at](http://www.lehrer.at/kosmetik/wp-content/uploads/sites/7/2021/06/sek2_gesamtpaket_philosophie.pdf)
+
+Geschmack:
+
+[Geschmack bildet - IQSH-Publikationen](https://publikationen.iqsh.de/paedagogik-praevention.html?file=files/Inhalte/PDF-Downloads/Publikationen/Geschmack%20bildet.pdf&cid=iso-19-277)
+
+[Grundbegriffe zur Philosophie über den Geschmack - Internet Archive](https://archive.org/details/10574682bsb)
+
+[Sozialer Status und kultureller Geschmack: Ein methodenkritischer ...](https://www.researchgate.net/publication/320536216_Sozialer_Status_und_kultureller_Geschmack_Ein_methodenkritischer_Vergleich_empirischer_Uberprufungen_der_Omnivore-Univore_These)
+
+Höhere Werte:
+
+[Alois Riehls Auseinandersetzung mit Werten](https://revistas.ucm.es/index.php/KANT/article/download/88699/4564456566166)
+
+[Einführung in die Praktische Philosophie anhand von ausgewählten ...](https://www.fernuni-hagen.de/roettgers/docs/prph1.pdf)
+
+[Das Recht der Philosophie in Hegels Philosophie des Rechts](http://archiv.ub.uni-heidelberg.de/volltextserver/17740/1/fulda1968.pdf)
+
+
 ---
 
 *Teil der visuellen Bell-Projekt-Sammlung*  
