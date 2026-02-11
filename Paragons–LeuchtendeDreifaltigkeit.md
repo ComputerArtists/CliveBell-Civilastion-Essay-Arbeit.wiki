@@ -74,6 +74,56 @@ Die Leuchtende Dreifaltigkeit zeigt, dass Zivilisation möglich ist – und zwar
 
 Die Paragons sind die **drei leuchtenden Fixsterne** – selten, isoliert, aber ewig als Maßstab für alles, was danach kommt.
 
+## Weiterführende Links:
+
+Kunst:
+
+[Kunst und Funktion - Zur Einführung in die Fragestellung](http://archiv.ub.uni-heidelberg.de/artdok/1661/1/Busch_Kunst_und_Funktion_zur_Einfuehrung_in_die_Fragestellung_1987.pdf)
+
+[Zeitgenössische Kunst verstehen - museenkoeln.de](http://www.museenkoeln.de/Downloads/mdk/mdk_Didakt-Karte_komplett.pdf)
+
+[Einführung in die Literatur und Kunst der Moderne und Postmoderne](https://beckassets.blob.core.windows.net/product/readingsample/770936/9783825226114_excerpt_001.pdf)
+
+Drama:
+
+[Das Drama - Mittelschulvorbereitung](https://www.mittelschulvorbereitung.ch/contentLD/DE/T92uDrama.pdf)
+
+[THEATERSTÜCKE IM PHILOSOPHIEUNTERRICHT](https://d-nb.info/982116551/34)
+
+[EINFÜHRUNG IN DIE DRAMENANALYSE - WordPress.com](https://textgefluester.files.wordpress.com/2017/11/einfc3bchrung-drama.pdf)
+
+Induvidualismus:
+
+[Individualismus aus Sicht verschiedener Kulturen](https://d-nb.info/1104173336/34)
+
+[Wie ist Individualität möglich? - Institut für Sozialwissenschaften](https://www.sowi.hu-berlin.de/de/lehrbereiche/ehemalige-lehrbereiche/allgemeine-soziologie/publikationen/mller-2015-wie-ist-individualitt-mglich.pdf/@@download/file/M%C3%BCller%202015%20-%20Wie%20ist%20Individualit%C3%A4t%20m%C3%B6glich.pdf)
+
+[Sozialistischer Individualismus](https://www.rosalux.de/fileadmin/rls_uploads/pdfs/Marsdal_SozialistischerIndividualismus_d.pdf)
+
+Renecaince:
+
+[4 RENAISSANCE IN DEUTSCHLAND - Ein kunstgeographisches ...](https://ubt.opus.hbz-nrw.de/files/199/04_Renaissance_in_Deutschland.pdf)
+
+[RENAISSANCE, HUMANISMUS UND INDIVIDUALISMUS](https://opus.bibliothek.uni-wuerzburg.de/opus4-wuerzburg/frontdoor/deliver/index/docId/3796/file/Defreyndiss.pdf)
+
+[Baugeschichte: Renaissance](https://ethz.ch/content/dam/ethz/special-interest/arch/idb/holzer-dam/Skripte/Baugeschichte/Vertiefung/Baugeschichte_08_Renaissance.pdf)
+
+Geschmack:
+
+[Ästhetik des guten Geschmacks - Harald Lemke](http://www.haraldlemke.de/texte/Lemke_Vorstudie.pdf)
+
+[Das Gefühl für das Schöne: Kants Konzeption des Geschmacks](https://repository.dl.itc.u-tokyo.ac.jp/record/2009976/files/jt048001.pdf)
+
+[Eckart Liebau / Jörg Zirfas (Hrsg.): Die Bildung des Geschmacks ...](https://www.pedocs.de/volltexte/2016/12172/pdf/EWR_2012_5_Westphal_Rezension_Liebau_Zirfas_Die_Bildung_des_Geschmacks.pdf)
+
+Mannieren:
+
+[Das Designprinzip - Uni Kassel](https://www.uni-kassel.de/upress/online/frei/978-3-86219-048-5.volltext.frei.pdf)
+
+[Der Mythos vom Verstehen : ein Gang durch die Kunstgeschichte ...](https://docserv.uni-duesseldorf.de/servlets/DerivateServlet/Derivate-2303/303.pdf)
+
+[Nietzsche über das Ganze](https://edoc.ub.uni-muenchen.de/12040/1/Mauch_Philipp.pdf)
+
 ---
 
 *Teil der visuellen Bell-Projekt-Sammlung*  
