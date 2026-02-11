@@ -69,6 +69,40 @@ Kapitel VII sagt:
 
 Es ist Bells **Programm** – bewusst anti-egalitär und elitär.
 
+## Weiterführende Links:
+
+Krieg:
+
+[Krieg - EPub Bayreuth](https://epub.uni-bayreuth.de/4047/1/spektrum_ausgabe_02_2018.pdf)
+
+[Vom Kriege - Clausewitz-Gesellschaft e.V.](https://www.clausewitz-gesellschaft.de/wp-content/uploads/2014/12/VomKriege-a4.pdf)
+
+[Sunzi - Die Kunst des Krieges - WRD.CH](https://www.wrd.ch/triboni/store/Sunzi_Kunst_des_Krieges1.pdf?mthd=get&name=wrd_store1&sign=Y13iAS%2FpDd2D5JiF6GWsLQ%3D%3D&id=hyuemmxdhaaaaaaabmbb&fmt=application%2Fpdf)
+
+Frieden:
+
+[Texte rund um das Thema Frieden](https://www.martinskirche.info/wp-content/uploads/Impuls_3_Texte.pdf)
+
+[ekd_friedensdenkschrift.pdf](https://www.ekd.de/ekd_de/ds_doc/ekd_friedensdenkschrift.pdf)
+
+[Andacht: Frieden leben](https://skj.bz.it/wordpress/wp-content/uploads/2020/03/Andacht-Frieden-leben.pdf)
+
+Revolution:
+
+[The philosophy of the revolution, book I : Nasser, Gamal Abdel ...](https://archive.org/details/ThePhilosophyOfTheRevolutionBookI)
+
+[Philosophie der Revolution - kommunismusgeschichte.de](https://www.kommunismusgeschichte.de/lesen/analyse/article/detail/philosophie-der-revolution)
+
+[Ein Hohelied auf die Revolution aus den Niederungen kritischer ...](https://grundrissedotblog.wordpress.com/wp-content/uploads/2023/07/ein-hohelied-auf-die-revolution.pdf)
+
+Zivilisierte Minderheit.
+
+[Gemeinsam für Demokratie und gegen Extremismus](https://www.bmi.bund.de/SharedDocs/downloads/DE/publikationen/themen/ministerium/BMI24021.pdf?__blob=publicationFile&v=8)
+
+[Europäischen Menschenrechtskonvention - ECHR](https://www.echr.coe.int/documents/d/echr/convention_DEU)
+
+[Schöne neue Demokratie - Rosa-Luxemburg-Stiftung](https://www.rosalux.de/fileadmin/rls_uploads/pdfs/Texte_39.pdf)
+
 ---
 
 *Teil der visuellen Bell-Projekt-Sammlung*  
