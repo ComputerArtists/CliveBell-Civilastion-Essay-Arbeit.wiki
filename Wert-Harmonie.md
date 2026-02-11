@@ -58,6 +58,50 @@ Der Sense of Values ist die **emotionale und ästhetische Seele**, die in den fo
 
 Der Sense of Values ist das **Herzstück** – ohne ihn ist alles andere nur äußere Hülle.
 
+## Weiterführende Links
+
+Partehenon:
+
+[PARTHENON](https://www.lem.lu/pdf/trape/2021/Scholzen,%20Anne%20(6C5)%20-%20Parthenon.pdf)
+
+[Der Parthenon Herausgegeben](https://ia801405.us.archive.org/24/items/in.ernet.dli.2015.69502/2015.69502.Der-Parthenon-Herausgegeben_text.pdf)
+
+[Zur Zusammenführung der Parthenonskulpturen](https://archiv.ub.uni-heidelberg.de/propylaeumdok/6622/1/Stupperich_Zur_Zusammenfuehrung_Parthenonskulpturen_2005_.pdf)
+
+Micheangelo:
+
+[Michelangelo Mappe des Kunstwarts. Die Hauptbilder der ...](https://dbc.wroc.pl/Content/2720/PDF/002713.pdf)
+
+[Michelangelo](https://www.br.de/radio/bayern2/sendungen/radiowissen/geschichte/michelangelo-106~attachment.pdf?)
+
+[Hommage an Michelangelo - Deutsches Ärzteblatt](https://www.aerzteblatt.de/pdf/112/8/a342.pdf)
+
+Platon:
+
+[Platon: die Werke - opera-platonis](http://opera-platonis.de/Platon_Werke.pdf)
+
+[Platon: Das Problem der Gerechtigkeit in der Politeia - OPARU](https://oparu.uni-ulm.de/bitstream/handle/123456789/327/vts_448.pdf?sequence=1)
+
+[Plato's Höhlengleichnis](http://www.math.uni-bremen.de/didaktik/ma/ralbers/Veranstaltungen/Einf2PSI05/Material/Hoehlengleich.pdf)
+
+[VL4 - Platon - Liniengleichnis](https://www.geisteswissenschaften.fu-berlin.de/we01/institut/mitarbeiter/emeriti-und-profs-im-ruhestand/kraemer/PDFs/Vorlesung_AugeDesDenkens/VL4---Platon---Liniengleichnis.pdf)
+
+Leonardo:
+
+[drawings of leonardo da vinci](https://archive.org/download/drawingsofleonar00leonuoft/drawingsofleonar00leonuoft.pdf)
+
+[Leonardo da Vinci - Projekt Gutenberg](https://www.projekt-gutenberg.org/mereschk/leonardo/titlepage.html)
+
+[Leonardo da Vinci - Kunst Realschule](https://www.kunst.realschule.bayern.de/fileadmin/user_upload/kunst_rs/1_Bildende_Kunst/Kuenstler/Leonardo.pdf)
+
+Voltaire:
+
+[Literatur Voltaire](https://www.br.de/radio/bayern2/sendungen/radiowissen/deutsch-und-literatur/voltaire-philosoph-glossar-100~attachment.pdf?)
+
+[Erzählungen – François Marie Arouet de Voltaire - Projekt Gutenberg](https://projekt-gutenberg.org/authors/francois-marie-arouet-de-voltaire/books/erzaehlungen/)
+
+[VOLTAIRE – Lernen von einem Altmeister der europäischen ...](https://kahl-marburg.hier-im-netz.de/Voltaire2007.pdf)
+
 ---
 
 *Teil der visuellen Bell-Projekt-Sammlung*  
