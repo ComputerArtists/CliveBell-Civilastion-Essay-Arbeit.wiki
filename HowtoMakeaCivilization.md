@@ -43,7 +43,7 @@ Gleichheit, Massenwohlstand und Demokratie sind **Gegner** der Zivilisation.
 Das Kapitel VII wurde in sieben Processing-Skripten umgesetzt – jedes zeigt einen Aspekt des Rezepts:
 
 - **[Rezept-Buch](Rezept-Buch)** – aufgeschlagenes Buch mit Bells Maßnahmen (Muße, Luxus, Vernunft…)
-- **Garten der Elite** – goldener Garten (Muße & Luxus) wächst aus dunklem Boden
+- **[Garten der Elite](GartenderElite)** – goldener Garten (Muße & Luxus) wächst aus dunklem Boden
 - **Lichtschule** – Lichtkegel von oben (Vernunft & Erziehung)
 - **Waage der Zivilisation** – Elite vs. Masse (bewusste Ungleichheit)
 - **Schutzglocke der Vernunft** – goldene Glocke schützt vor Krieg & Chaos
