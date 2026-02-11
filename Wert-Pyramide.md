@@ -62,6 +62,50 @@ Die Wert-Pyramide zeigt den **hierarchischen Aufbau** der Zivilisation – und b
 
 Der Sense of Values ist das **Herzstück** – ohne ihn bleibt die Pyramide stumpf und grau.
 
+## Weiterführende Links:
+
+Herz der Zivilsation:
+
+[Theorie der Zivilität - Freie Universität Berlin](http://userpage.fu-berlin.de/vvp/210225%20Theoriee.pdf)
+
+[Frank-Walter Steinmeier: Reden und Interviews. Band 8](https://www.bundespraesident.de/SharedDocs/Downloads/DE/Publikationen/Redenband-8-barrierefreies-pdf.pdf?__blob=publicationFile&v=2)
+
+[Gaudium et spes](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_ge.html)
+
+Kunst:
+
+[Kunst Skript](https://soldnerschule.de/.cm4all/uproc.php/0/Kunst%20Skript%20Quali%202025.pdf?cdp=a&_=1961f55a74a)
+
+[Die Kunst : Free Download, Borrow, and Streaming - Internet Archive](https://archive.org/details/bub_gb_8D0EAAAAYAAJ)
+
+[TEXTE ZUR KUNST](https://www.textezurkunst.de/)
+
+Wille:
+
+[Freier Wille als Mechanismus?](https://jkriz.de/kuhl-folien.pdf)
+
+[Der Wille zur Macht, by Friedrich Nietzsche, a Project Gutenberg ...](https://www.gutenberg.org/files/60360/60360-h/60360-h.htm)
+
+[Natürlicher und freier Wille: eine Studie zum bürgerlichen Recht](https://opus.bibliothek.uni-augsburg.de/opus4/files/65505/65505.pdf)
+
+Utilitarismus:
+
+[Einführung in den Utilitarismus](https://utilitarismus.net/pdf/Einfuehrung_in_den_Utilitarismus_Utilitarismus_net.pdf)
+
+[DER UTILITARISMUS JOHN STUART MILLS](https://docserv.uni-duesseldorf.de/servlets/DerivateServlet/Derivate-24489/G%C3%B6hmann,%20Dirk%20-%20Der%20Utilitarismus%20John%20Stuart%20Mills.pdf)
+
+[Utilitarismus - Christoph Lumer](http://www.lumer.info/wp-content/uploads/2012/04/A063_Lumer_Utilitarismus.pdf)
+
+Notwendigkeit:
+
+[Faktizität, Notwendigkeit und Zufälligkeit bei Husserl](https://epub.ub.uni-muenchen.de/12544/1/Faktizitaet_Notwendigkeit_und_Zufaelligkeit_bei_Husserl.1.1doc.pdf)
+
+
+
+[Zufall oder Notwendigkeit? Die Frage nach dem Grundgesetz des ...](https://homepage.univie.ac.at/franz.martin.wimmer/zufall83.pdf)
+
+Überleben:
+
 ---
 
 *Teil der visuellen Bell-Projekt-Sammlung*  
