@@ -70,6 +70,40 @@ Kapitel VII sagt:
 
 Es ist Bells **Programm** – bewusst anti-egalitär und elitär.
 
+## Weiterführende Links:
+
+Ungleichheit:
+
+[﻿Globale Ungleichheiten und das Schließen und Öffnen nationaler ...](https://www.wsi.de/data/wsimit_2018_05_weiss.pdf)
+
+[Ungleichheit wird es immer geben« - Soziologie](https://publikationen.soziologie.de/index.php/kongressband_2014/article/view/283/pdf_49)
+
+[Ungleichheit und Gerechtigkeit: Aktuelle Studien zu Differenz und ...](https://www.ssoar.info/ssoar/bitstream/handle/document/17018/ssoar-1997-muller-ungleichheit_und_gerechtigkeit_aktuelle_studien.pdf?sequence=1)
+
+Fortschritt durch Ungleicheit:
+
+[izpb | 354 | Soziale Ungleichheit | bpb](https://www.bpb.de/system/files/dokument_pdf/BPB_IzpB_354_Soziale_Ungleichheit_Gesamt_230406_RZ_bf.pdf)
+
+[Soziale Ungleichheit und die Rolle sozialer Beziehungen ... - peDOCS](https://www.pedocs.de/volltexte/2023/25941/pdf/Betz_et_al_2022_Soziale_Ungleichheit_und_die_Rolle.pdf)
+
+[Die internationale und nationale Debatte über Ungleichheit](https://www.bertelsmann-stiftung.de/fileadmin/files/BSt/Publikationen/GrauePublikationen/NW_Debatte_ueber_Ungleichheit.pdf)
+
+Elite Kultur:
+
+[Aufstieg und Fall der akademischen Elite. Den UniversitÃ ... - peDOCS](https://www.pedocs.de/volltexte/2021/6364/pdf/ZEP_1996_4_Harnischfeger_Aufstieg_und_Fall.pdf)
+
+[Wissenschaftskulturen in Deutschland - VolkswagenStiftung](https://www.volkswagenstiftung.de/sites/default/files/documents/Studie_Wissenschaftskulturen%20in%20Deutschland_web.pdf)
+
+[Top Ten Soziologie](https://publikationen.soziologie.de/index.php/soziologie/article/download/796/1053/3756)
+
+Massenwohlstand:
+
+[Zwischen Aufschwung und Anpassung](https://www.bpb.de/system/files/dokument_pdf/SR-10798_Aufbau-Ost_ba_220312.pdf)
+
+[Der kurze Traum immerwährender Prosperität - ISF München](https://www.isf-muenchen.de/pdf/isf-archiv/1989-lutz-kurze%20traum-prosperitaet.pdf)
+
+[Soziale Verantwortung und Nachhaltigkeit im Bankensektor](https://mediatum.ub.tum.de/doc/1344355/document.pdf)
+
 ---
 
 *Teil der visuellen Bell-Projekt-Sammlung*  
