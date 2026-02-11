@@ -44,7 +44,7 @@ Das Kapitel VII wurde in sieben Processing-Skripten umgesetzt – jedes zeigt ei
 
 - **[Rezept-Buch](Rezept-Buch)** – aufgeschlagenes Buch mit Bells Maßnahmen (Muße, Luxus, Vernunft…)
 - **[Garten der Elite](GartenderElite)** – goldener Garten (Muße & Luxus) wächst aus dunklem Boden
-- **Lichtschule** – Lichtkegel von oben (Vernunft & Erziehung)
+- **[Lichtschule](Lichtschule)** – Lichtkegel von oben (Vernunft & Erziehung)
 - **Waage der Zivilisation** – Elite vs. Masse (bewusste Ungleichheit)
 - **Schutzglocke der Vernunft** – goldene Glocke schützt vor Krieg & Chaos
 - **Lichtbaum** – Baum mit dunklem Wurzelwerk und goldener Krone (Aufstieg durch Erziehung)
