@@ -72,6 +72,48 @@ Kapitel VII sagt:
 
 Es ist Bells **Programm** – bewusst anti-egalitär und elitär.
 
+## Weiterführende Links:
+
+Muße Luxus:
+
+[Otium, Muße, Müßiggang – mit Vorsicht zu genießen - FreiDok plus](https://freidok.uni-freiburg.de/files/220771/AsBynyFNvpqUUHUJ/otium_20_035-055.pdf)
+
+[Muße und Moderne - OAPEN Library](https://library.oapen.org/bitstream/id/041bb97b-e670-4d5d-9aee-2203d7325ceb/external_content.pdf)
+
+[Luxus. Die Ambivalenz des Überflüssigen in der Moderne - Inlibra](https://www.inlibra.com/10.5771/9783835321755.pdf)
+
+Geschmack Schönheit:
+
+[Was ist Schönheit? (Große Begriff der Philosophie Platons)](https://sfb89b7e12c5b103c.jimcontent.com/download/version/1345150650/module/6416415685/name/Sch%C3%B6nheit%20bei%20Platon.pdf)
+
+[Ueber die ästhetische Erziehung des Menschen – Friedrich Schiller](https://projekt-gutenberg.org/authors/friedrich-schiller/books/friedrich-schiller-ueber-die-aesthetische-erziehung-des-menschen/)
+
+[Die Geschichte der Ästhetischen Bildung - PDF anzeigen](https://www.kubi-online.de/print/pdf/node/3180)
+
+Arbeit Notwendigkeit:
+
+[Wie kommt die Ethik in die Arbeit? Dem Ursprung des Wortes nach ...](https://www.grundeinkommen-hamburg.de/wp-content/uploads/2020/03/Wie-kommt-die-Ethik-in-die-Arbeit.pdf)
+
+[Aus Politik und Zeitgeschichte Humanisierung der Arbeit](https://www.bpb.de/system/files/pdf/59ME3U.pdf)
+
+[aktuelle analysen Nr. 40 "Bedeutungswandel der Arbeit"](https://www.hss.de/fileadmin/migration/downloads/aa40.pdf)
+
+Masse:
+
+[Bildung der Massen. Hegemonietheoretische Überlegungen](https://www.pedocs.de/volltexte/2025/33186/pdf/CastroVarela_2023_Bildung_der_Massen.pdf)
+
+[Psychologie der Massen](https://ubdocs.aau.at/open/voll/altbestand/AC01088104.pdf)
+
+[Die Masse](https://uol.de/f/4/inst/sport/download/soziologie/Meyer_-_Disziplin_und_Leidenschaften.pdf)
+
+Der Mensch:
+
+[Was ist der Mensch - Ernst Klett Verlag](https://www2.klett.de/sixcms/media.php/229/Was+ist+der+Mensch.pdf)
+
+[Menschliches, Allzumenschliches 1.pdf - adriaan.biz](https://adriaan.biz/nietzsche/Menschliches,%20Allzumenschliches%201.pdf)
+
+[The Project Gutenberg eBook of Betrachtungen über die ...](https://www.gutenberg.org/files/27532/27532-h/27532-h.htm)
+
 ---
 
 *Teil der visuellen Bell-Projekt-Sammlung*  
