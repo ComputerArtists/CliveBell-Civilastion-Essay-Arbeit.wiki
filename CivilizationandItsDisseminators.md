@@ -94,13 +94,31 @@ Träger der Zivilisation:
 
 [Der Ursprung der Familie, des Privateigentums und des Staats](https://marx-wirklich-studieren.net/wp-content/uploads/2012/11/engels-ursprung-der-familie-usw.pdf)
 
-
+[Marcel GRANET: Die Chinesische Zivilisation. Familie, Gesellschaft ...](https://www.oag.uni-hamburg.de/noag-archiv/noag-123-1978/rez-2.pdf)
 
 Künstler:
 
+[Philosophie als Kunst - Projekt Gutenberg](https://www.projekt-gutenberg.org/keyserlh/philkuns/chap003.html)
+
+[Handbuch Kunstphilosophie: Philosophie des Bildes - UTB](https://www.utb.de/doi/pdf/10.36198/9783838558417-246-259)
+
+[Schopenhauers „Künstlerphilosophie par excellence“ im Spiegel ...](https://download.uni-mainz.de/fb05-philosophie-schopenhauer/files/2020/03/2012_Koniczek.pdf)
+
 Intellektuelle:
 
+[Spiritualität und intellektuelle Redlichkeit](https://www.philosophie.fb05.uni-mainz.de/files/2014/04/TheorPhil_Metzinger_SIR_2013.pdf)
+
+[Intellektuelle - Bundeszentrale für politische Bildung](https://www.bpb.de/system/files/pdf/BGG8SS.pdf)
+
+[Intellektuelle - Marx200.org](https://marx200.org/sites/default/files/vorworte/intellektuelle-hkwm06ii/index.pdf)
+
 Aristokraten:
+
+[Die Einheit der acht Bücher der „Politik“ des Aristoteles](https://epub.ub.uni-muenchen.de/12375/2/AristotelesXXIIKongressPublikation_gekuerzt_.pdf)
+
+[1 Sokrates als Begründer der kritischen Gesellschaftsphilosophie](http://www.w-thorwart.de/assets/01_sokrates.pdf)
+
+[Die ›Politik‹ des Aristoteles – eine unitarische Interpretation](https://philarchive.org/archive/DRKDPD)
 
 ---
 
